@@ -48,9 +48,8 @@ doing proof-of-concept implementations, tutoring general topology, and even writ
 <p>I was involved in the <a href="https://handshake.org/">Handshake</a> project, with tiny contributions to the
   node and the protocol. I've built a web wallet for it, and a <a href="https://github.com/handshake-labs">block explorer</a>.</p>
 
-<p>In 2021-2023 I was mostly doing Ethereum-related development. For example, we launched speculative NFT projects: 
-<a href="https://opensea.io/collection/exponentials">Exponentials</a>, <a href="https://opensea.io/collection/logarithms">Logarithms</a>;
-mined gems on GPU with CUDA; wrote code to participate in overhyped onchain sales (when MEV had not yet been a thing);
+<p>In 2021-2023 I was mostly doing Ethereum-related development. For example, we launched speculative projects, mined
+gems on GPU with CUDA; also I wrote code to participate in overhyped onchain sales (when MEV had not yet been a thing);
 mimicked human interaction for web platforms and tried my best with some <a href="https://legendreprf.org/">open
 cryptography problems</a>, however with no results..</p>
 
