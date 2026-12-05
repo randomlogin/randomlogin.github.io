@@ -1,0 +1,8 @@
+{
+  "names": {
+    "notanamereally": "79c43f4da998792a891446246f7a7e35c8f0b0a4e3e209b1ae14a2479ac703cf"
+  },
+  "relays": {
+    "79c43f4da998792a891446246f7a7e35c8f0b0a4e3e209b1ae14a2479ac703cf": ["wss://relay.damus.io", "wss://nos.lol"]
+  }
+}

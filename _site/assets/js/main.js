@@ -34,6 +34,8 @@ document.addEventListener("DOMContentLoaded", function () {
       var big = document.createElement("img");
       big.src = link.getAttribute("href");
       big.alt = img.alt;
+      big.style.cssText = "height:calc(100vh - 2rem);width:auto;max-width:calc(100vw - 2rem);" +
+        "background:#fff;border-radius:6px;";
       overlay.appendChild(big);
       function close() {
         overlay.remove();
